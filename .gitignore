@@ -1,0 +1,7 @@
+# Private: Hue bridge API key + your light allowlist (create with scripts/hue-setup.py)
+hue.json
+# Private: your location for the weather pill (copy from config.example.json)
+config.json
+
+__pycache__/
+*.pyc

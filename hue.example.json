@@ -1,0 +1,8 @@
+{
+    "bridge": "192.168.1.2",
+    "key": "created-by-scripts/hue-setup.py",
+    "allowedLights": {
+        "00:17:88:01:00:00:00:00-0b": "Desk lamp (Hue color lamp)",
+        "00:17:88:01:00:00:00:01-0b": "Lightstrip (Hue lightstrip plus)"
+    }
+}
